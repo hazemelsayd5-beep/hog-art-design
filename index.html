@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>HOG Art Design</title>
+<meta name="claude:search" content="Phase 1 homepage preview for HOG Art Design, a luxury furniture and home decor store for Egypt. Bilingual Arabic and English with a language switcher, hero, category cards, demo best sellers, promo banner and footer. Looks like a minimalist ivory, brown and gold furniture brand site.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500&display=swap">
+<style>
+:root{--bg:#F5F1E8;--surface:#FFFFFF;--sand:#D8C8B5;--brown:#49382D;--ink:#252525;--gold:#B69A72;--muted:#6b5d52;--line:#e3d9ca;
+--serif:"Cormorant Garamond",Georgia,serif;--sans:"Inter","Cairo",system-ui,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1d1814;--surface:#262019;--sand:#3a3027;--brown:#e8dccb;--ink:#f1ebe0;--gold:#c8ac82;--muted:#b3a595;--line:#3a3027;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1d1814;--surface:#262019;--sand:#3a3027;--brown:#e8dccb;--ink:#f1ebe0;--gold:#c8ac82;--muted:#b3a595;--line:#3a3027;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6}
+html[lang=ar] body{font-family:"Cairo",var(--sans)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.bar{background:var(--brown);color:var(--bg);text-align:center;font-size:13px;padding:8px 12px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:20}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.logo{font-family:var(--serif);font-size:26px;letter-spacing:.14em;color:var(--brown);font-weight:600}
+.logo small{display:block;font-family:var(--sans);font-size:9px;letter-spacing:.35em;color:var(--gold);margin-top:-4px}
+nav ul{display:flex;gap:22px;list-style:none;padding:0;font-size:14px}
+nav a:hover{color:var(--gold)}
+.tools{display:flex;gap:10px;align-items:center}
+.btn-i{background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer}
+.menu{display:none}
+@media(max-width:900px){.menu{display:inline-block}nav{display:none;position:absolute;inset-inline:0;top:68px;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 20px}nav.open{display:block}nav ul{flex-direction:column;gap:12px}}
+.hero{min-height:520px;display:flex;align-items:center;background:linear-gradient(135deg,var(--sand),var(--bg) 70%);border-bottom:1px solid var(--line)}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(38px,6vw,72px);line-height:1.1;color:var(--brown);max-width:14ch}
+html[lang=ar] .hero h1{font-family:"Cairo";font-weight:700;line-height:1.35}
+.hero p{max-width:46ch;margin:18px 0 28px;color:var(--muted);font-size:17px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.b{display:inline-block;padding:13px 28px;font-size:14px;letter-spacing:.04em;border:1px solid var(--brown)}
+.b1{background:var(--brown);color:var(--bg)}.b2{color:var(--brown)}
+.b:hover{border-color:var(--gold)}
+section{padding:64px 0}
+h2{font-family:var(--serif);font-weight:500;font-size:clamp(28px,4vw,40px);color:var(--brown);margin-bottom:28px}
+html[lang=ar] h2{font-family:"Cairo";font-weight:700}
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px}
+.cat{aspect-ratio:4/5;background:linear-gradient(160deg,var(--sand),var(--surface));border:1px solid var(--line);display:flex;align-items:flex-end;padding:16px;font-weight:600;color:var(--brown);transition:border-color .25s}
+.cat:hover{border-color:var(--gold)}
+.prods{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
+.card{background:var(--surface);border:1px solid var(--line)}
+.ph{aspect-ratio:1;background:var(--sand);display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--muted);position:relative}
+.tag{position:absolute;top:10px;inset-inline-start:10px;background:var(--gold);color:#fff;font-size:11px;padding:2px 8px}
+.card .in{padding:14px}
+.pr{display:flex;gap:10px;align-items:baseline;margin:4px 0 12px}
+.pr b{color:var(--brown)}.pr s{color:var(--muted);font-size:13px}
+.add{width:100%;padding:10px;background:none;border:1px solid var(--brown);color:var(--brown);font:inherit;cursor:pointer}
+.add:hover{background:var(--brown);color:var(--bg)}
+.promo{background:var(--brown);color:var(--bg);text-align:center;padding:56px 20px}
+.promo h2{color:var(--bg);margin-bottom:10px}
+.promo .b{border-color:var(--gold);color:var(--bg);margin-top:18px}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px;text-align:center}
+.why div{padding:22px;border:1px solid var(--line);background:var(--surface);font-weight:600;color:var(--brown)}
+.nl{display:flex;gap:8px;max-width:460px;margin-top:14px}
+.nl input{flex:1;padding:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit}
+footer{background:var(--surface);border-top:1px solid var(--line);padding:44px 0 24px;font-size:14px;color:var(--muted)}
+.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px;margin-bottom:28px}
+footer h4{color:var(--brown);margin-bottom:8px}
+.note{background:var(--sand);color:var(--brown);font-size:12px;text-align:center;padding:6px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="note" data-ar="معاينة المرحلة الأولى: الواجهة فقط، والسلة والباك إند لم يتم ربطهما بعد. المنتجات والصور تجريبية." data-en="Phase 1 preview: front end only. Cart and backend are not connected yet. Products and images are demo data."></div>
+<div class="bar" data-ar="توصيل مجاني للطلبات فوق مبلغ يحدده المتجر (قيمة تجريبية)" data-en="Free delivery above an amount set by the store (demo value)"></div>
+<header>
+<div class="wrap hd">
+<a class="logo" href="#">HOG<small>ART DESIGN</small></a>
+<nav id="nav"><ul>
+<li><a href="#" data-ar="الرئيسية" data-en="Home"></a></li>
+<li><a href="#cats" data-ar="المتجر" data-en="Shop"></a></li>
+<li><a href="#cats" data-ar="غرفة المعيشة" data-en="Living Room"></a></li>
+<li><a href="#cats" data-ar="غرفة النوم" data-en="Bedroom"></a></li>
+<li><a href="#cats" data-ar="غرفة السفرة" data-en="Dining Room"></a></li>
+<li><a href="#cats" data-ar="ديكور المنزل" data-en="Home Decor"></a></li>
+<li><a href="#best" data-ar="وصل حديثاً" data-en="New Arrivals"></a></li>
+<li><a href="#promo" data-ar="العروض" data-en="Offers"></a></li>
+<li><a href="#foot" data-ar="من نحن" data-en="About Us"></a></li>
+<li><a href="#foot" data-ar="اتصل بنا" data-en="Contact Us"></a></li>
+</ul></nav>
+<div class="tools">
+<button class="btn-i" id="lang">English</button>
+<button class="btn-i" aria-label="Wishlist">♡</button>
+<button class="btn-i" aria-label="Cart">🛒 <span id="cc">0</span></button>
+<button class="btn-i menu" id="mb" aria-label="Menu">☰</button>
+</div></div></header>
+
+<div class="hero"><div class="wrap">
+<h1 data-ar="ارتقِ بتجربة معيشتك" data-en="Elevate Your Living Experience"></h1>
+<p data-ar="اكتشف أثاثاً خالداً وإكسسوارات منزلية جميلة مصممة لتحويل مساحتك." data-en="Discover timeless furniture and beautiful home accessories designed to transform your space."></p>
+<div class="cta"><a class="b b1" href="#cats" data-ar="استكشف المجموعة" data-en="Explore Collection"></a><a class="b b2" href="#best" data-ar="تسوق الآن" data-en="Shop Now"></a></div>
+</div></div>
+
+<section id="cats"><div class="wrap">
+<h2 data-ar="تسوق حسب القسم" data-en="Shop by Category"></h2>
+<div class="cats" id="catgrid"></div>
+</div></section>
+
+<section id="best" style="padding-top:0"><div class="wrap">
+<h2 data-ar="الأكثر مبيعاً (منتجات تجريبية)" data-en="Best Sellers (demo products)"></h2>
+<div class="prods" id="pg"></div>
+</div></section>
+
+<div class="promo" id="promo"><h2 data-ar="عروض الموسم" data-en="Seasonal Offers"></h2>
+<p data-ar="خصومات على مجموعات مختارة (نص تجريبي)" data-en="Discounts on selected collections (demo text)"></p>
+<a class="b" href="#best" data-ar="اكتشف العروض" data-en="See Offers"></a></div>
+
+<section><div class="wrap">
+<h2 data-ar="لماذا نحن" data-en="Why Choose Us"></h2>
+<div class="why">
+<div data-ar="جودة فاخرة" data-en="Premium Quality"></div>
+<div data-ar="تصميمات عصرية" data-en="Modern Designs"></div>
+<div data-ar="توصيل موثوق" data-en="Trusted Delivery"></div>
+<div data-ar="دفع آمن" data-en="Secure Payments"></div>
+<div data-ar="دعم العملاء" data-en="Customer Support"></div>
+</div>
+<h2 style="margin-top:48px" data-ar="النشرة البريدية" data-en="Newsletter"></h2>
+<p style="color:var(--muted)" data-ar="النموذج غير متصل بخدمة بريد بعد." data-en="This form is not connected to an email service yet."></p>
+<div class="nl"><input id="em" type="email" placeholder="email@example.com" aria-label="Email"><button class="b b1" id="sub" data-ar="اشترك" data-en="Subscribe"></button></div>
+<p id="subm" style="margin-top:8px;color:var(--gold)"></p>
+</div></section>
+
+<footer id="foot"><div class="wrap">
+<div class="fg">
+<div><h4>HOG Art Design</h4><p data-ar="أثاث وديكور فاخر لمنزلك." data-en="Luxury furniture and decor for your home."></p></div>
+<div><h4 data-ar="خدمة العملاء" data-en="Customer Service"></h4><p data-ar="سياسة الاسترجاع · الخصوصية · الشروط والأحكام" data-en="Returns · Privacy · Terms and Conditions"></p></div>
+<div><h4 data-ar="تواصل معنا" data-en="Contact"></h4><p dir="ltr" style="text-align:start">01090703049</p></div>
+<div><h4 data-ar="طرق الدفع" data-en="Payment Methods"></h4><p data-ar="الدفع عند الاستلام · تحويل بنكي · بوابة دفع · محفظة (قيد الإعداد)" data-en="Cash on delivery · Bank transfer · Gateway · Wallet (to be set up)"></p></div>
+</div>
+<p>© 2026 HOG Art Design</p>
+</div></footer>
+
+<script>
+var L="ar";
+var CATS=[["غرفة المعيشة","Living Room"],["غرفة النوم","Bedroom"],["غرفة السفرة","Dining Room"],["الكنب","Sofas"],["الطاولات","Tables"],["الكراسي","Chairs"],["التخزين","Storage"],["ديكور المنزل","Home Decor"],["الإضاءة","Lighting"],["الإكسسوارات","Accessories"]];
+var PRODS=[["كنبة ثلاثية","Three-Seat Sofa",42000,48000,"جديد","New"],["سرير مزدوج","Double Bed",36500,41000,"الأكثر مبيعاً","Best Seller"],["طاولة سفرة","Dining Table",28900,32000,"",""],["مرآة حائط","Wall Mirror",6800,8000,"الأكثر مبيعاً","Best Seller"]];
+function fmt(n){return n.toLocaleString(L=="ar"?"ar-EG":"en-US")+(L=="ar"?" ج.م":" EGP")}
+function render(){
+ var d=document.documentElement;d.lang=L;d.dir=L=="ar"?"rtl":"ltr";
+ document.querySelectorAll("[data-ar]").forEach(function(e){e.textContent=e.getAttribute("data-"+L)});
+ var i=L=="ar"?0:1;
+ document.getElementById("catgrid").innerHTML=CATS.map(function(c){return '<a class="cat" href="#">'+c[i]+'</a>'}).join("");
+ document.getElementById("pg").innerHTML=PRODS.map(function(p,k){var off=Math.round((1-p[2]/p[3])*100);
+  return '<div class="card"><div class="ph">'+(p[4]?'<span class="tag">'+p[4+i]+'</span>':'')+(L=="ar"?"صورة تجريبية":"Demo image")+'</div><div class="in"><div>'+p[i]+'</div><div class="pr"><b>'+fmt(p[2])+'</b><s>'+fmt(p[3])+'</s><span style="color:var(--gold);font-size:12px">-'+off+'%</span></div><button class="add" data-k="'+k+'">'+(L=="ar"?"أضف إلى السلة":"Add to Cart")+'</button></div></div>'}).join("");
+ document.getElementById("lang").textContent=L=="ar"?"English":"العربية";
+ document.getElementById("em").placeholder=L=="ar"?"بريدك الإلكتروني":"Your email";
+}
+var n=0;
+document.addEventListener("click",function(e){
+ if(e.target.classList.contains("add")){n++;document.getElementById("cc").textContent=n}
+});
+document.getElementById("lang").onclick=function(){L=L=="ar"?"en":"ar";render()};
+document.getElementById("mb").onclick=function(){document.getElementById("nav").classList.toggle("open")};
+document.getElementById("sub").onclick=function(){document.getElementById("subm").textContent=L=="ar"?"هذا عرض توضيحي، لم يتم حفظ البريد.":"Demo only, your email was not saved."};
+render();
+</script>
+</body>
+</html>
